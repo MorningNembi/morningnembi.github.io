@@ -4,48 +4,74 @@ export const content = {
       greeting: "안녕하세요, 저는",
       name: "이정택",
       ending: "입니다.",
-      subtitle: "AI Engineer & Resercher",
-      description: "복잡한 기술을 직관적인 경험으로 바꿉니다.\n사용자의 삶에 가치를 더하는 AI 서비스를 만듭니다."
+      subtitle: "AI Engineer & Researcher",
+      description: "데이터를 토대로 AI 경험 향상을 위해 노력하는 AI 엔지니어입니다.\n새로운 기술을 지켜보기보다 먼저 만들어보며 검증하는 것을 좋아합니다.",
+      email: "cvb1060@naver.com",
+      github: "https://github.com/MorningNembi"
     },
     about: {
       experience: [
         {
-          title: 'AI Synergy Planning Intern',
-          company: 'NAVER Cloud',
-          period: '2025.09 ~ 현재',
+          title: 'AI Agent 개발 인턴',
+          company: '제논 (Genon)',
+          period: '2026.06 ~ 현재',
           description: [
-            '**HyperClova X를 활용한 AI 경험 리서치 및 기획**',
-            'MCP에서의 OAuth 리서치 및 네이버 로그인 통합 Naver Remote MCP 개발',
-            '**Clova Studio 및 네이버 클라우드 블로그용 쿡북 제작**',
-            'MCP 실전 쿡북 시리즈(3부: OAuth 인증이 통합된 MCP 서버 구축하기 메인 작성, 전반적인 작성 서포트)',
-            'LangChain v1.0으로 멀티에이전트 만들기: 미들웨어로 완성하는 리포트 AI(작성 완료, 12월 중순 개시 예정)',
+            '**통합 금융 앱 AI Agent 구축**',
+            '금융 도메인 MCP 서버 개발 및 Agent 도구 연동',
+            '고신뢰 환경에서의 오동작·리스크 통제 구조 설계'
           ],
-          tags: ['AI Research', 'MCP', 'Agent', 'HyperClova X', 'Planning']
+          tags: ['AI Agent', 'MCP', 'LLM', '금융']
         },
         {
-          title: '생성형 AI 2기',
-          company: 'Kakao Tech Bootcamp',
-          period: '2025.02 ~ 2025.08',
+          title: 'AI Synergy Planning 팀 인턴',
+          company: 'NAVER Cloud',
+          period: '2025.09 ~ 2026.02',
           description: [
-            '**위치 기반 공동구매 서비스 개발 (뭉치면 산다)**',
-            'URL 기반 공동구매 공고글 자동 생성 기능 개발',
-            '자연어 기반 서비스 이용(검색, 참여) Multi-Agent 개발',
-            '**문서 기반 문제 생성 서비스 개발 (TestPrep AI)**',
-            '카카오 테크 해커톤 본선 진출 (Top 6 / 26팀)',
-            '핵심 RAG 파이프라인 구축 및 프롬프트 엔지니어링 수행'
+            '**HyperCLOVA X 기반 CLOVA Studio 내부 AX 솔루션 기획 및 PoC 데모 개발**',
+            'CLOVA Studio 공식 Cookbook 집필 — MCP 실전 쿡북 4부, 조회수 8k+ (시리즈 합산 1만+, 2026.05 기준)',
+            '경쟁사 AI 플랫폼(WatsonX·Bedrock 등) 비교 분석, Skills·DeepAgent 등 최신 기술 검토 후 사내 기술 자산화'
           ],
-          tags: ['Agent', 'RAG', 'LangChain', 'FastAPI', 'Python']
+          tags: ['HyperCLOVA X', 'CLOVA Studio', 'MCP', 'AX 기획']
+        },
+        {
+          title: '생성형 AI 2기 수료',
+          company: '카카오테크 부트캠프',
+          period: '2025.01 ~ 2025.08',
+          description: [
+            '**위치 기반 공동구매 서비스 (뭉치면 산다) AI 개발**',
+            'URL 기반 공고글 자동 생성과 Multi-Agent 자연어 챗봇 개발',
+            '**문서 기반 문제 생성 서비스 (TestPrep AI)** RAG 파이프라인 구축, 해커톤 본선 진출'
+          ],
+          tags: ['LangGraph', 'RAG', 'Multi-Agent', 'FastAPI']
+        },
+        {
+          title: '연구 보조 계약직',
+          company: '한국환경연구원 (KEI)',
+          period: '2024.08 ~ 2024.09 등 (2개월 × 5회, 총 10개월)',
+          description: [
+            '물국토연구본부 환경계획연구실 — 지표면 온도(LST), 수목 탄소 흡수·배출, 식생 지수 관련 연구 보조',
+            'QGIS·GeoPandas·Rasterio 기반 공간 데이터 처리, 머신러닝 모델 학습을 통한 예측 연구 보조'
+          ],
+          tags: ['GIS', 'Remote Sensing', 'ML', 'Python']
         }
       ],
       education: [
         {
           title: '서울시립대학교',
           degree: '공간정보공학과 학사',
-          period: '2019.03 - 2025.08',
-          description: ['학점 3.50/4.5']
+          period: '2019.03 ~ 2025.08',
+          description: [
+            '학점 3.50/4.5 (전공 3.76/4.5)',
+            '공간데이터베이스 연구실 학부연구생 (2022.12 ~ 2024.12)'
+          ]
         }
       ],
       certs: [
+        {
+          title: '정보처리기사',
+          issuer: '한국산업인력공단',
+          date: '2026.06.12'
+        },
         {
           title: '빅데이터분석기사',
           issuer: '한국데이터산업진흥원',
@@ -64,8 +90,14 @@ export const content = {
       ],
       awards: [
         {
-          title: 'Kakaotech Bootcamp Hackathon Finalist',
-          issuer: 'Kakaotech bootcamp',
+          title: 'SoftBank Hackathon 2025 in Korea',
+          issuer: 'SoftBank',
+          date: '2025',
+          description: ['채용 연계 해커톤 본선 진출']
+        },
+        {
+          title: '카카오테크 부트캠프 해커톤',
+          issuer: '카카오테크 부트캠프',
           date: '2025',
           description: ['TestPrep AI 프로젝트', '26개 팀 중 상위 6팀 본선 진출']
         },
@@ -73,7 +105,16 @@ export const content = {
           title: '공간정보산업진흥원장상',
           issuer: '공간정보산업진흥원',
           date: '2024',
-          description: ['공간정보경진대회 본상']
+          description: ['2024 공간정보경진대회']
+        }
+      ],
+      papers: [
+        {
+          title: '식생지수를 활용한 LULUCF 정주지 온실가스 인벤토리 산정을 위한 수목 탐지 방법 개발',
+          role: '공동1저자',
+          date: '2023.12',
+          venue: 'Korean Journal of Remote Sensing 게재',
+          description: ['2023 GeoAI데이터학회 추계학술대회 발표']
         }
       ]
     },
@@ -84,6 +125,7 @@ export const content = {
         techStack: "기술 스택",
         keyFeatures: "주요 기능",
         achievement: "성과",
+        troubleshooting: "문제 해결",
         links: {
           github: "GitHub",
           demo: "Live",
@@ -93,23 +135,23 @@ export const content = {
       projects: [
         {
           id: 1,
-          title: 'Clova Studio 쿡북 작성',
+          title: 'CLOVA Studio 공식 Cookbook',
           category: 'Technical Writing',
           image: '/images/clova-cookbook.png',
-          description: 'Clova Studio 및 네이버 클라우드 플랫폼 기술 활용 가이드 문서 작성',
+          description: 'CLOVA Studio·네이버클라우드 공식 쿡북 집필 (MCP 실전 쿡북 4부)',
           details: {
-            problem: 'Clova Studio와 네이버 클라우드 블로그에 업로드 될 쿡북 작성',
-            solution: 'LangChain, MCP, Agent 등 다양한 주제로 실무 중심의 쿡북 시리즈를 작성하여 개발자들의 학습 곡선을 낮췄습니다.',
+            problem: 'CLOVA Studio와 네이버클라우드 블로그에 게재할 공식 쿡북 작성',
+            solution: 'MCP·LangChain·Agent 등 최신 주제로 쿡북을 작성해 CLOVA Studio 공식 Cookbook과 네이버클라우드 블로그에 동시 게재했습니다.',
             role: 'Technical Writer & Developer',
-            tech: ['Clova Studio', 'MCP', 'LangChain', 'OAuth 2.0', 'FastMCP'],
+            tech: ['CLOVA Studio', 'MCP', 'OAuth 2.1', 'LangChain', 'FastMCP'],
             features: [
-              'MCP 실전 쿡북 시리즈 3부: OAuth 인증이 통합된 MCP 서버 구축하기 (메인 작성)',
-              'LangChain v1.0으로 멀티에이전트 만들기: 미들웨어로 완성하는 리포트 AI (작성 완료, 12월 중순 개시 예정)',
-              'LangChain DeepAgent 관련 쿡북, Agentic RAG 관련 쿡북 작성 예정',
-              '실무 중심의 코드 예제 및 상세한 설명 제공',
-              '개발자 커뮤니티 피드백 반영 및 지속적인 업데이트'
+              'MCP 실전 쿡북 시리즈 4부 집필 (메인 작성)',
+              'OAuth 인증이 통합된 MCP 서버 구축하기',
+              'LangChain v1.0으로 멀티에이전트 만들기: 미들웨어로 완성하는 리포트 AI',
+              'LLM을 위한 PDF-to-Markdown 문서 처리 가이드',
+              '네이버클라우드 공식 블로그 동시 게재'
             ],
-            achievement: '쿡북 시리즈를 통해 개발자들이 MCP 및 LangChain 활용법을 학습하였으며, 네이버 클라우드 공식 블로그에 게재되어 높은 조회수를 기록했습니다.'
+            achievement: 'CLOVA Studio 공식 Cookbook 등재, 조회수 8k+ (시리즈 합산 1만+ · 2026.05 기준)'
           },
           links: {
             demo: 'https://www.ncloud-forums.com/forum/6/',
@@ -121,20 +163,20 @@ export const content = {
           title: '뭉치면 산다 (Moongsan)',
           category: 'AI & Data Science',
           image: '/images/moongsan.png',
-          description: '판교 지역 기반 공동구매 서비스 & AI 자동화',
+          description: '판교 지역 기반 공동구매 플랫폼 · AI 자동화',
           details: {
-            problem: '공동구매의 번거로운 절차(공고 생성, 참여 관리)와 정보 탐색의 어려움',
-            solution: '생성형 AI를 활용하여 URL 기반 공고글 자동 생성 및 자연어 기반 챗봇으로 서비스 이용 편의성을 극대화했습니다.',
-            role: 'AI Engineer & Architecture Design',
-            tech: ['LangChain', 'LangGraph', 'FastAPI', 'MySQL', 'Vector DB'],
+            problem: '공동구매 공고 생성·참여 관리의 번거로움과 정보 탐색의 어려움',
+            solution: '생성형 AI로 URL 기반 공고글 자동 생성과 자연어 챗봇을 구현해 공동구매 전 과정을 자동화했습니다.',
+            role: 'AI Engineer (AI 2인 팀)',
+            tech: ['LangGraph', 'FastAPI', 'pgvector', 'MySQL', 'Docker', 'Langfuse', 'Vertex AI'],
             features: [
-              'URL 기반 공고글 자동 생성 (LangGraph 크롤링 파이프라인)',
-              '자연어 기반 서비스 조작 (Multi-Agent Supervisor)',
-              '하이브리드 검색 시스템 설계',
-              'Docker 기반 컨테이너 배포'
+              'URL 기반 공고글 자동 생성 (LangGraph 크롤링 파이프라인, OCR 폴백)',
+              'Multi-Agent Supervisor 기반 자연어 챗봇 (검색·생성·URL·대화 에이전트)',
+              '오픈소스 Langfuse 도입으로 AI 기능 로그·트레이싱 구축',
+              'Cosine Similarity 기반 유사도 검색으로 평균 응답 31.1초 → 25.3초 단축'
             ],
-            achievement: '서비스 출시 후 1개월 내 100+ 사용자 확보, 공고 생성 시간 80% 단축 달성',
-            troubleshooting: 'Vector DB 검색 정확도 개선을 위해 하이브리드 검색(키워드 + 벡터) 방식을 도입하여 검색 정확도를 35% 향상시켰습니다.'
+            achievement: '약 3개월 운영 · 실 사용자 67명 · 총 거래액 40여만 원 · Disquiet* Product of the week 1위',
+            troubleshooting: 'Groundedness Check를 직접 제안해 도입했지만 광고·네비게이션 노이즈로 오버필터링이 발생해 성공률이 96%→80%로 떨어졌습니다. 50개 URL을 실측(F1 0.95)한 뒤 Cosine Similarity 기반 검색 구조로 대체해 성공률 96%·정확도 94%·평균 25.3초를 회복했고, Supervisor 라우팅을 단순화해 불필요한 토큰 소모도 줄였습니다.'
           },
           links: {
             demo: 'https://moongsan.com/',
@@ -146,20 +188,20 @@ export const content = {
           title: 'TestPrep AI',
           category: 'AI & Data Science',
           image: '/images/testprep.png',
-          description: '사용자 문서 기반 문제 자동 생성 서비스',
+          description: '사용자 문서 기반 맞춤형 문제 생성 서비스',
           details: {
             problem: '학습 자료를 바탕으로 스스로 문제를 만들어 공부하기 어려움',
-            solution: 'RAG 파이프라인을 통해 업로드된 문서를 분석하고 LLM을 활용하여 객관식 문제를 자동 생성하는 서비스를 구축했습니다.',
-            role: 'AI Pipeline Architect & Backend Dev',
-            tech: ['Python', 'LangChain', 'OpenAI', 'Chroma', 'FastAPI'],
+            solution: 'PDF 기반 RAG 파이프라인과 프롬프트 엔지니어링으로 난이도·유형별 문제를 자동 생성하는 서비스를 구축했습니다.',
+            role: 'AI Engineer (AI 2인 팀)',
+            tech: ['LangChain', 'RAG', 'FastAPI', 'OpenAI', 'Docker', 'YAML'],
             features: [
-              '문서 기반 문제 생성 (RAG)',
-              'PDF/텍스트 문서 업로드 및 시각화',
-              '문제 풀기 및 정답/해설 제공',
-              'FastAPI 기반 LLM 추론 서버 구축'
+              'PDF 문서 기반 RAG 파이프라인 (FAISS retriever)',
+              '난이도(상/중/하) × 유형(객관식/주관식/서술형) 9개 프롬프트를 YAML로 관리',
+              '비동기 리팩토링으로 응답 30초~1분 → 평균 20초 내외 (60% 이상 단축)',
+              'CoT 프롬프트 + LLM Judge 사후 검증으로 문제 품질 확보'
             ],
-            achievement: '카카오 테크 해커톤 본선 진출 (Top 6 / 26팀), 문제 생성 정확도 85% 달성',
-            troubleshooting: 'PDF 파싱 시 표와 이미지 처리 문제를 해결하기 위해 PyMuPDF와 OCR을 결합한 하이브리드 파싱 방식을 적용했습니다.'
+            achievement: '카카오테크 부트캠프 해커톤 26팀 중 상위 6팀 본선 진출',
+            troubleshooting: 'FastAPI 비동기 코드에서 I/O-bound 작업이 순차 처리되어 응답이 30초~1분까지 걸렸습니다. 해커톤 종료 후 팀 코드 리뷰로 원인을 확인하고, 각 문제 생성을 병렬로 처리하도록 리팩토링해 60% 이상의 속도 개선을 이끌어냈습니다.'
           },
           links: {
             demo: null,
@@ -168,109 +210,203 @@ export const content = {
         },
         {
           id: 4,
-          title: 'Remote MCP (Naver & Kakao)',
+          title: 'OAuth 인증 통합 MCP 서버',
           category: 'Research',
           image: 'https://github.com/user-attachments/assets/5e38b6ae-78a9-4556-8678-9c2086912f7d',
-          description: 'OAuth 인증 통합 MCP 서버 (네이버 검색/캘린더, 카카오톡 메시지)',
+          description: '네이버·카카오 로그인을 MCP 도구로 — Naver · Kakaotalk Remote MCP',
           details: {
-            problem: 'MCP 서버에서 사용자 인증이 필요한 외부 서비스 연동의 필요성',
-            solution: 'FastMCP와 OAuth 2.0을 연동하여 네이버 및 카카오 서비스를 통합한 MCP 서버를 구현했습니다.',
-            role: 'Sole Developer',
-            tech: ['FastMCP', 'Python', 'OAuth 2.0', 'OIDC', 'CLOVA Studio API'],
+            problem: '로그인 인증이 필요한 개인화 서비스를 MCP로 사용하기 어려움',
+            solution: 'FastMCP를 커스텀해 OAuth 2.1(PKCE) 기반 Remote MCP 서버를 구축하고, 네이버·카카오 로그인 API를 MCP 도구로 구현했습니다.',
+            role: '개인 프로젝트 (단독 개발)',
+            tech: ['FastMCP', 'OAuth 2.1', 'PKCE', 'OIDC', 'Python', 'Naver/Kakao Login API'],
             features: [
-              '네이버: OAuth 2.0 연동 (PKCE 지원), 웹 검색, 캘린더 일정 추가',
-              '카카오: OAuth 2.0 & OIDC 연동, 메시지 발송, 친구 목록 조회',
-              '반응형 메시지 뷰어 제공',
-              '자동 동의 처리 및 토큰 관리'
+              '네이버: 캘린더 일정 추가, 검색, 현재 시간 반환 도구',
+              '카카오: 친구 UUID·이름 검색, 친구/나에게 메시지 보내기',
+              'OIDC의 PKCE(code_challenge) 지원을 확인해 OAuth 2.1 사양 충족',
+              'CLOVA Studio 공식 Cookbook 4부 등재 (조회수 8k+ / 시리즈 합산 1만+)'
             ],
-            achievement: 'MCP 생태계에 OAuth 인증 통합 사례를 제시하여 커뮤니티에서 50+ 스타 획득',
-            troubleshooting: 'PKCE 플로우 구현 시 state 파라미터 검증 오류를 해결하기 위해 세션 기반 상태 관리를 도입했습니다.'
+            achievement: 'CLOVA Studio 공식 Cookbook(MCP 실전 쿡북) 등재, 조회수 8k+ · 시리즈 합산 1만+ (2026.05 기준)',
+            troubleshooting: 'OAuth AccessToken 유효기간이 약 1시간인데 RefreshToken 재발급 로직이 없었고, 로컬 환경에서는 토큰이 평문 파일로 노출될 위험이 있었습니다. 기술적 편의보다 보안 트레이드오프를 먼저 고려해 1시간 단위 재인증 방식을 채택했습니다.'
           },
           links: {
             demo: null,
-            github: null
+            github: 'https://github.com/MorningNembi/kakaotalk-remote-mcp',
+            extra: [
+              { label: 'Naver Remote MCP', url: 'https://github.com/MorningNembi/naver-remote-mcp' }
+            ]
+          }
+        },
+        {
+          id: 5,
+          title: '미집행 공원 우선 보전 지역 선정',
+          category: 'Data & ML',
+          image: null,
+          description: '공원일몰제 대응 — 미집행 공원의 환경적 가치 정량화',
+          details: {
+            problem: '공원일몰제로 사라질 위기의 미집행 공원 중 우선 보전 대상을 정량적으로 선정할 필요',
+            solution: '공원·도로 등 공간 데이터를 전처리하고 머신러닝 모델링으로 환경적 가치를 정량화해 우선순위를 산정했습니다.',
+            role: '학부 연구 (약 4개월)',
+            tech: ['Python', 'QGIS', 'ML', '공간 데이터 분석'],
+            features: [
+              '공원·도로 등 공간 데이터 전처리 및 공간 조인',
+              '도시공원의 다원적 기능을 고려한 환경적 가치 지표 설계',
+              'ML 모델링 기반 우선 보전 지역 선정'
+            ],
+            achievement: '2024 공간정보경진대회 공간정보산업진흥원장상 수상'
+          },
+          links: {
+            demo: null,
+            github: null,
+            paper: null
+          }
+        },
+        {
+          id: 6,
+          title: '식생지수 기반 수목 탐지',
+          category: 'Research',
+          image: null,
+          description: 'Sentinel-2 위성영상 기반 LULUCF 온실가스 인벤토리 산정 연구',
+          details: {
+            problem: 'LULUCF 정주지 온실가스 인벤토리 산정을 위한 수목 탐지 방법이 필요',
+            solution: 'Sentinel-2 위성 13개 식생지수로 도시림 수목 위치를 탐지하고, 인벤토리 산정을 위한 수목 탐지 방법을 제안했습니다.',
+            role: '학부 연구 (약 2개월)',
+            tech: ['Python', '위성 영상 처리', 'ML', '식생지수', '공간 데이터 분석'],
+            features: [
+              'Sentinel-2 위성 13개 식생지수 활용',
+              '도시림 수목 위치 탐지 모델 구현',
+              'LULUCF 정주지 온실가스 인벤토리 산정 방법 제안'
+            ],
+            achievement: 'Korean Journal of Remote Sensing 게재 (공동1저자) · 2023 GeoAI데이터학회 추계학술대회 발표'
+          },
+          links: {
+            demo: null,
+            github: null,
+            paper: null
           }
         }
       ]
     },
     resume: {
-      skillsTitle: "Technical Skills"
+      skillsTitle: "Technical Skills",
+      papersTitle: "Papers"
     }
   },
   en: {
     hero: {
       greeting: "Hi, I am",
-      name: "JeongTaek Lee.",
+      name: "JeongTaek Lee",
       ending: "",
-      subtitle: "AI Developer & Tech Lover",
-      description: "I am an AI Developer focusing on user-centric AI services.\nI strive to create intuitive and useful AI solutions."
+      subtitle: "AI Engineer & Researcher",
+      description: "I am an AI engineer working to improve AI experiences with data.\nI like to build new technology first rather than just watching it, and verify it in practice.",
+      email: "cvb1060@naver.com",
+      github: "https://github.com/MorningNembi"
     },
     about: {
       experience: [
         {
-          title: 'AI Research & Planning Intern',
-          company: 'NAVER Cloud',
-          period: '2025.09 ~ Present',
+          title: 'AI Agent Development Intern',
+          company: 'Genon',
+          period: '2026.06 ~ Present',
           description: [
-            '**AI Experience Research & Planning using HyperClova X**',
-            'Researched OAuth in MCP and developed Naver Remote MCP with Naver Login integration',
-            'AI industry research and feature planning',
-            'Created cookbooks for Clova Studio and Naver Cloud blog'
+            '**Building an AI Agent for an integrated finance app**',
+            'Developing financial-domain MCP servers and connecting agent tools',
+            'Designing malfunction and risk control structures for high-reliability environments'
           ],
-          tags: ['AI Research', 'MCP', 'OAuth', 'HyperClova X', 'Planning']
+          tags: ['AI Agent', 'MCP', 'LLM', 'Finance']
         },
         {
-          title: 'Generative AI Track 2nd Cohort',
-          company: 'Kakao Tech Bootcamp',
-          period: '2025.02 ~ 2025.08',
+          title: 'AI Synergy Planning Team Intern',
+          company: 'NAVER Cloud',
+          period: '2025.09 ~ 2026.02',
           description: [
-            '**Moongsan - Location-based Group Buying Service Development**',
-            'Developed automatic group buying post generation feature based on URLs',
-            'Developed AI assistant for service usage (search, participation) using natural language',
-            '**TestPrep AI - Document-based Question Generation Service Development**',
-            'Advanced to finals (Top 6 out of 26 teams) in Kakao Tech Hackathon',
-            'Built core RAG pipeline and conducted prompt engineering'
+            '**Planned internal AX solutions on HyperCLOVA X / CLOVA Studio and built PoC demos**',
+            'Wrote official CLOVA Studio Cookbooks — 4-part MCP series, 8k+ views (10k+ across the series, as of May 2026)',
+            'Benchmarked competing AI platforms (WatsonX, Bedrock) and turned hands-on reviews of Skills and DeepAgent into internal technical assets'
           ],
-          tags: ['Generative AI', 'RAG', 'LangChain', 'FastAPI', 'Python']
+          tags: ['HyperCLOVA X', 'CLOVA Studio', 'MCP', 'AX Planning']
+        },
+        {
+          title: 'Generative AI Track, 2nd Cohort',
+          company: 'Kakao Tech Bootcamp',
+          period: '2025.01 ~ 2025.08',
+          description: [
+            '**Developed AI for a location-based group buying service (Moongsan)**',
+            'Built URL-based post generation and a Multi-Agent natural language chatbot',
+            '**Built a document-based question generation service (TestPrep AI)** with a RAG pipeline; advanced to hackathon finals'
+          ],
+          tags: ['LangGraph', 'RAG', 'Multi-Agent', 'FastAPI']
+        },
+        {
+          title: 'Research Assistant (Contract)',
+          company: 'Korea Environment Institute (KEI)',
+          period: '2024.08 ~ 2024.09 and later (2 months x 5, 10 months total)',
+          description: [
+            'Water & Land Research Division, Environmental Planning Research Lab — assisted research on land surface temperature (LST), tree carbon uptake/emission, and vegetation indices',
+            'Processed spatial data with QGIS, GeoPandas, and Rasterio; supported predictive modeling with machine learning'
+          ],
+          tags: ['GIS', 'Remote Sensing', 'ML', 'Python']
         }
       ],
       education: [
         {
           title: 'University of Seoul',
-          degree: 'Bachelor of Geoinformatics',
-          period: '2019.03 - 2025.08',
-          description: ['GPA 3.50/4.5']
+          degree: 'B.S. in Geoinformatics',
+          period: '2019.03 ~ 2025.08',
+          description: [
+            'GPA 3.50/4.5 (Major GPA 3.76/4.5)',
+            'Undergraduate researcher, Spatial Database Laboratory (2022.12 ~ 2024.12)'
+          ]
         }
       ],
       certs: [
         {
+          title: 'Engineer Information Processing',
+          issuer: 'Human Resources Development Service of Korea',
+          date: '2026.06.12'
+        },
+        {
           title: 'Big Data Analysis Engineer',
-          issuer: 'K-Data',
-          date: ''
+          issuer: 'Korea Data Agency',
+          date: '2024.07.12'
         },
         {
           title: 'SQLD',
-          issuer: 'K-Data',
-          date: ''
+          issuer: 'Korea Data Agency',
+          date: '2023.12.15'
         },
         {
           title: 'ADsP',
-          issuer: 'K-Data',
-          date: ''
+          issuer: 'Korea Data Agency',
+          date: '2023.06.16'
         }
       ],
       awards: [
         {
-          title: 'Kakaotech Bootcamp Hackathon Finalist',
-          issuer: 'Kakaotech bootcamp',
+          title: 'SoftBank Hackathon 2025 in Korea',
+          issuer: 'SoftBank',
           date: '2025',
-          description: ['TestPrep AI Project', 'Selected as Top 6 out of 26 teams']
+          description: ['Advanced to the finals of the hiring-linked hackathon']
+        },
+        {
+          title: 'Kakao Tech Bootcamp Hackathon',
+          issuer: 'Kakao Tech Bootcamp',
+          date: '2025',
+          description: ['TestPrep AI project', 'Top 6 out of 26 teams, advanced to finals']
         },
         {
           title: 'Korea Spatial Information Industry Promotion Agency Award',
           issuer: 'Korea Spatial Information Industry Promotion Agency',
           date: '2024',
-          description: ['Spatial Information Competition Award']
+          description: ['2024 Spatial Information Competition']
+        }
+      ],
+      papers: [
+        {
+          title: '식생지수를 활용한 LULUCF 정주지 온실가스 인벤토리 산정을 위한 수목 탐지 방법 개발 (Development of a Tree Detection Method for LULUCF Settlement Greenhouse Gas Inventory Using Vegetation Indices)',
+          role: 'Co-first author',
+          date: '2023.12',
+          venue: 'Korean Journal of Remote Sensing (in Korean)',
+          description: ['Presented at the 2023 GeoAI Data Society Fall Conference']
         }
       ]
     },
@@ -281,6 +417,7 @@ export const content = {
         techStack: "Tech Stack",
         keyFeatures: "Key Features",
         achievement: "Achievement",
+        troubleshooting: "Troubleshooting",
         links: {
           github: "GitHub",
           demo: "Live",
@@ -290,23 +427,23 @@ export const content = {
       projects: [
         {
           id: 1,
-          title: 'Clova Studio Cookbook Writing',
+          title: 'Official CLOVA Studio Cookbook',
           category: 'Technical Writing',
           image: '/images/clova-cookbook.png',
-          description: 'Technical documentation for Clova Studio and Naver Cloud Platform',
+          description: 'Official CLOVA Studio / NAVER Cloud cookbooks (4-part MCP series)',
           details: {
-            problem: 'Creating cookbooks for Clova Studio and Naver Cloud blog',
-            solution: 'Authored a series of practical cookbooks on various topics including LangChain, MCP, and Agent to lower the learning curve for developers.',
+            problem: 'Needed official cookbooks for CLOVA Studio and the NAVER Cloud blog',
+            solution: 'Wrote cookbooks on current topics such as MCP, LangChain, and agents, published as official CLOVA Studio Cookbook and on the NAVER Cloud blog.',
             role: 'Technical Writer & Developer',
-            tech: ['Clova Studio', 'MCP', 'LangChain', 'OAuth 2.0', 'FastMCP'],
+            tech: ['CLOVA Studio', 'MCP', 'OAuth 2.1', 'LangChain', 'FastMCP'],
             features: [
-              'MCP Practical Cookbook Series Part 3: Building MCP Server with OAuth Integration (Main Author)',
-              'Building Multi-Agent with LangChain v1.0: Report AI with Middleware (Completed, scheduled for mid-December)',
-              'Upcoming cookbooks on LangChain DeepAgent and Agentic RAG',
-              'Practical code examples and detailed explanations',
-              'Continuous updates based on developer community feedback'
+              '4-part MCP hands-on cookbook series (main author)',
+              'Building an MCP server with OAuth authentication',
+              'Building multi-agents with LangChain v1.0: a report AI with middleware',
+              'PDF-to-Markdown document processing guide for LLMs',
+              'Published on the official NAVER Cloud blog as well'
             ],
-            achievement: 'The cookbook series helped developers learn MCP and LangChain usage, published on Naver Cloud official blog with high view counts.'
+            achievement: 'Featured as official CLOVA Studio Cookbook, 8k+ views (10k+ across the series, as of May 2026)'
           },
           links: {
             demo: 'https://www.ncloud-forums.com/forum/6/',
@@ -318,20 +455,20 @@ export const content = {
           title: 'Moongsan',
           category: 'AI & Data Science',
           image: '/images/moongsan.png',
-          description: 'Location-based Group Buying Service & AI Automation',
+          description: 'Pangyo-based group buying platform with AI automation',
           details: {
-            problem: 'Cumbersome procedures for group buying (post creation, participation management) and difficulty in finding information',
-            solution: 'Maximized convenience by using Generative AI to automatically create posts from URLs and a natural language chatbot for service interaction.',
-            role: 'AI Engineer & Architecture Design',
-            tech: ['LangChain', 'LangGraph', 'FastAPI', 'MySQL', 'Vector DB'],
+            problem: 'Group buying is cumbersome (post creation, participation management) and information is hard to find',
+            solution: 'Automated the whole group buying flow with generative AI: URL-based post generation and a natural language chatbot.',
+            role: 'AI Engineer (2-person AI team)',
+            tech: ['LangGraph', 'FastAPI', 'pgvector', 'MySQL', 'Docker', 'Langfuse', 'Vertex AI'],
             features: [
-              'Auto Post Generation from URL (LangGraph crawling pipeline)',
-              'Natural Language Service Control (Multi-Agent Supervisor)',
-              'Hybrid Search System Design',
-              'Docker-based Container Deployment'
+              'URL-based post generation (LangGraph crawling pipeline with OCR fallback)',
+              'Natural language chatbot on a Multi-Agent Supervisor (search, generation, URL, and chat agents)',
+              'Open-source Langfuse for AI feature logging and tracing',
+              'Cosine Similarity retrieval cut average response time from 31.1s to 25.3s'
             ],
-            achievement: 'Acquired 100+ users within 1 month of service launch, achieved 80% reduction in post creation time',
-            troubleshooting: 'Improved search accuracy by 35% by introducing hybrid search (keyword + vector) method to enhance Vector DB search accuracy.'
+            achievement: 'Ran for about 3 months: 67 real users, ~KRW 400k in total transactions, #1 Product of the week on Disquiet*',
+            troubleshooting: 'I proposed and introduced a Groundedness Check, but advertising and navigation noise caused over-filtering and success rate fell from 96% to 80%. After measuring 50 URLs (F1 0.95), I replaced it with Cosine Similarity retrieval, recovering 96% success rate, 94% accuracy, and 25.3s average response, and simplified Supervisor routing to cut unnecessary token usage.'
           },
           links: {
             demo: 'https://moongsan.com/',
@@ -343,20 +480,20 @@ export const content = {
           title: 'TestPrep AI',
           category: 'AI & Data Science',
           image: '/images/testprep.png',
-          description: 'Document-based Question Generation Service',
+          description: 'Question generation service built from the user\'s own documents',
           details: {
-            problem: 'Difficulty in creating self-study questions from learning materials',
-            solution: 'Built a service that analyzes uploaded documents via RAG pipeline and automatically generates multiple-choice questions using LLM.',
-            role: 'AI Pipeline Architect & Backend Dev',
-            tech: ['Python', 'LangChain', 'OpenAI', 'Chroma', 'FastAPI'],
+            problem: 'Creating your own practice questions from study material is hard',
+            solution: 'Built a service that generates questions by difficulty and type from PDF documents using a RAG pipeline and prompt engineering.',
+            role: 'AI Engineer (2-person AI team)',
+            tech: ['LangChain', 'RAG', 'FastAPI', 'OpenAI', 'Docker', 'YAML'],
             features: [
-              'Document-based Question Generation (RAG)',
-              'PDF/Text Document Upload & Visualization',
-              'Quiz Solving & Answer/Explanation',
-              'FastAPI-based LLM Inference Server'
+              'PDF-based RAG pipeline (FAISS retriever)',
+              'Nine prompts across difficulty (high/mid/low) and type (multiple choice/short answer/essay), managed in YAML',
+              'Async refactoring cut response time from 30-60s to about 20s on average (over 60% faster)',
+              'CoT prompting plus post-hoc LLM judge verification for question quality'
             ],
-            achievement: 'Advanced to Kakao Tech Hackathon finals (Top 6 / 26 teams), achieved 85% question generation accuracy',
-            troubleshooting: 'Applied hybrid parsing method combining PyMuPDF and OCR to solve table and image processing issues during PDF parsing.'
+            achievement: 'Top 6 out of 26 teams at the Kakao Tech Bootcamp Hackathon',
+            troubleshooting: 'I/O-bound work was executed sequentially in the FastAPI async code, so responses took 30-60 seconds. After the hackathon, team code review identified the cause, and I refactored question generation to run in parallel, achieving over 60% speedup.'
           },
           links: {
             demo: null,
@@ -365,33 +502,85 @@ export const content = {
         },
         {
           id: 4,
-          title: 'Remote MCP (Naver & Kakao)',
+          title: 'OAuth-Integrated MCP Servers',
           category: 'Research',
           image: 'https://github.com/user-attachments/assets/5e38b6ae-78a9-4556-8678-9c2086912f7d',
-          description: 'MCP Server with OAuth Integration (Naver Search/Calendar, KakaoTalk Messaging)',
+          description: 'Naver and Kakao login as MCP tools — Naver · Kakaotalk Remote MCP',
           details: {
-            problem: 'Need for integrating external services requiring user authentication in MCP server',
-            solution: 'Implemented MCP servers integrating Naver and Kakao services by connecting FastMCP with OAuth 2.0.',
-            role: 'Sole Developer',
-            tech: ['FastMCP', 'Python', 'OAuth 2.0', 'OIDC', 'CLOVA Studio API'],
+            problem: 'Personalized services behind a login were hard to use through MCP',
+            solution: 'Customized FastMCP to build Remote MCP servers on OAuth 2.1 (PKCE) and exposed Naver and Kakao login APIs as MCP tools.',
+            role: 'Personal project (solo)',
+            tech: ['FastMCP', 'OAuth 2.1', 'PKCE', 'OIDC', 'Python', 'Naver/Kakao Login API'],
             features: [
-              'Naver: OAuth 2.0 Integration (PKCE support), Web Search, Calendar Schedule Addition',
-              'Kakao: OAuth 2.0 & OIDC Integration, Message Sending, Friend List Retrieval',
-              'Responsive Message Viewer',
-              'Auto Consent Processing & Token Management'
+              'Naver: calendar event creation, search, and current time tools',
+              'Kakao: friend UUID and name lookup, messaging to friends or myself',
+              'Verified PKCE (code_challenge) support in OIDC and met the OAuth 2.1 spec',
+              'Featured as a 4-part official CLOVA Studio Cookbook (8k+ views / 10k+ across the series)'
             ],
-            achievement: 'Presented OAuth authentication integration case to MCP ecosystem, gained 50+ stars in community',
-            troubleshooting: 'Introduced session-based state management to resolve state parameter validation errors during PKCE flow implementation.'
+            achievement: 'Featured in the official CLOVA Studio Cookbook (MCP hands-on series), 8k+ views, 10k+ across the series (as of May 2026)',
+            troubleshooting: 'Access tokens live about an hour, there was no refresh-token logic, and in a local environment tokens could be exposed as plain text files. I prioritized the security trade-off over convenience and adopted re-authentication every hour.'
           },
           links: {
             demo: null,
-            github: null
+            github: 'https://github.com/MorningNembi/kakaotalk-remote-mcp',
+            extra: [
+              { label: 'Naver Remote MCP', url: 'https://github.com/MorningNembi/naver-remote-mcp' }
+            ]
+          }
+        },
+        {
+          id: 5,
+          title: 'Prioritizing Unexecuted Parks for Preservation',
+          category: 'Data & ML',
+          image: null,
+          description: 'Quantifying the environmental value of unexecuted urban parks before the park sunset law',
+          details: {
+            problem: 'Needed a quantitative way to pick which unexecuted parks to preserve before the park sunset law takes effect',
+            solution: 'Preprocessed spatial data on parks and roads, then quantified environmental value with machine learning to rank preservation priorities.',
+            role: 'Undergraduate research (about 4 months)',
+            tech: ['Python', 'QGIS', 'ML', 'Spatial data analysis'],
+            features: [
+              'Preprocessing and spatial joins of park and road datasets',
+              'Environmental value indicators reflecting the multiple functions of urban parks',
+              'ML-based selection of priority preservation areas'
+            ],
+            achievement: 'Won the Korea Spatial Information Industry Promotion Agency Award at the 2024 Spatial Information Competition'
+          },
+          links: {
+            demo: null,
+            github: null,
+            paper: null
+          }
+        },
+        {
+          id: 6,
+          title: 'Tree Detection with Vegetation Indices',
+          category: 'Research',
+          image: null,
+          description: 'Sentinel-2 based research for LULUCF greenhouse gas inventory',
+          details: {
+            problem: 'Needed a tree detection method to estimate LULUCF settlement greenhouse gas inventories',
+            solution: 'Detected urban forest tree locations with 13 Sentinel-2 vegetation indices and proposed a tree detection method for inventory estimation.',
+            role: 'Undergraduate research (about 2 months)',
+            tech: ['Python', 'Satellite image processing', 'ML', 'Vegetation indices', 'Spatial data analysis'],
+            features: [
+              'Used 13 Sentinel-2 vegetation indices',
+              'Implemented a tree location detection model for urban forests',
+              'Proposed a tree detection method for LULUCF settlement greenhouse gas inventories'
+            ],
+            achievement: 'Published in Korean Journal of Remote Sensing (co-first author) and presented at the 2023 GeoAI Data Society Fall Conference'
+          },
+          links: {
+            demo: null,
+            github: null,
+            paper: null
           }
         }
       ]
     },
     resume: {
-      skillsTitle: "Technical Skills"
+      skillsTitle: "Technical Skills",
+      papersTitle: "Papers"
     }
   }
 };

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FaGithub, FaExternalLinkAlt, FaTimes, FaFileAlt, FaBriefcase, FaGraduationCap, FaCertificate, FaTrophy } from 'react-icons/fa';
+import { FaGithub, FaExternalLinkAlt, FaTimes, FaFileAlt, FaBriefcase, FaGraduationCap, FaCertificate, FaTrophy, FaEnvelope, FaBook } from 'react-icons/fa';
 import { useLanguage } from '../contexts/LanguageContext';
 import { content } from '../data/content';
 import './ResumePage.css';
@@ -35,6 +35,14 @@ const ResumePage = () => {
           <p className="resume-profile-description">
             {t.hero.description.split('\n')[0]}
           </p>
+          <div className="resume-profile-links">
+            <a href={`mailto:${t.hero.email}`}>
+              <FaEnvelope /> {t.hero.email}
+            </a>
+            <a href={t.hero.github} target="_blank" rel="noopener noreferrer">
+              <FaGithub /> GitHub
+            </a>
+          </div>
         </div>
       </div>
 
@@ -116,6 +124,14 @@ const ResumePage = () => {
               <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
             </div>
           </div>
+          <div className="resume-skills-category">
+            <h4>Cloud</h4>
+            <div className="resume-skills-badges">
+              <img src="https://img.shields.io/badge/NAVER%20Cloud-03C75A?style=flat-square&logo=naver&logoColor=white" alt="NAVER Cloud" />
+              <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white" alt="GCP" />
+              <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS" />
+            </div>
+          </div>
         </div>
       </div>
 
@@ -140,6 +156,32 @@ const ResumePage = () => {
         </div>
       </div>
 
+      {/* Papers Section */}
+      {t.about.papers && t.about.papers.length > 0 && (
+        <div className="resume-papers-section">
+          <h2 className="resume-section-title">
+            <FaBook /> {t.resume.papersTitle}
+          </h2>
+          <div className="resume-papers-list">
+            {t.about.papers.map((paper, index) => (
+              <div key={index} className="resume-paper-item">
+                <h3 className="resume-paper-title">{paper.title}</h3>
+                <p className="resume-paper-meta">
+                  {[paper.role, paper.venue, paper.date].filter(Boolean).join(' · ')}
+                </p>
+                {paper.description && (
+                  <ul className="resume-paper-description">
+                    {paper.description.map((desc, i) => (
+                      <li key={i}>{desc}</li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
       {/* Project Modal */}
       <AnimatePresence>
         {selectedId && selectedProject && (
@@ -156,8 +198,10 @@ const ResumePage = () => {
                 <FaTimes />
               </button>
 
-              <div className="modal-header">
-                <img src={selectedProject.image} alt={selectedProject.title} className="modal-image" />
+              <div className={`modal-header${selectedProject.image ? '' : ' no-image'}`}>
+                {selectedProject.image && (
+                  <img src={selectedProject.image} alt={selectedProject.title} className="modal-image" />
+                )}
                 <div className="modal-title-row">
                   <div>
                     <span className="modal-category">{selectedProject.category}</span>
@@ -179,6 +223,11 @@ const ResumePage = () => {
                         <FaFileAlt /> {t.portfolio.modal.links.paper}
                       </a>
                     )}
+                    {selectedProject.links.extra && selectedProject.links.extra.map(link => (
+                      <a key={link.url} href={link.url} target="_blank" rel="noopener noreferrer" className="icon-link">
+                        <FaGithub /> {link.label}
+                      </a>
+                    ))}
                   </div>
                 </div>
               </div>
@@ -223,7 +272,7 @@ const ResumePage = () => {
 
                 {selectedProject.details.troubleshooting && (
                   <div className="modal-section">
-                    <h3>Troubleshooting</h3>
+                    <h3>{t.portfolio.modal.troubleshooting}</h3>
                     <p>{selectedProject.details.troubleshooting}</p>
                   </div>
                 )}

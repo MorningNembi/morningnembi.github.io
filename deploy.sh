@@ -1,22 +1,17 @@
 #!/bin/bash
+set -e
+
+# Restore the clean Vite template (root index.html is the deployed build output)
+cp index.template.html index.html
 
 # Build the project
 npm run build
 
-# Backup current source files
-mkdir -p .backup
-cp -r src .backup/
-cp -r public .backup/
-cp index.html .backup/
-cp vite.config.js .backup/
-cp package.json .backup/
-
-# Clear root files (keep essential directories)
-rm -f index.html
-
 # Copy dist contents to root
 cp dist/index.html ./
-cp -r dist/assets ./assets 2>/dev/null || true
+rm -rf assets
+cp -r dist/assets ./assets
+cp public/404.html ./
 
-echo "Deployment prepared. Dist contents copied to root."
+echo "Deployment prepared. Root index.html and assets/ now match dist/."
 echo "You can now commit and push to deploy."

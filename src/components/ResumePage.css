@@ -55,6 +55,27 @@
   line-height: 1.6;
 }
 
+.resume-profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.resume-profile-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.resume-profile-links a:hover {
+  color: var(--primary-color);
+}
+
 /* Section Title */
 .resume-section-title {
   font-size: 1.2rem;
@@ -297,6 +318,66 @@
   line-height: 1.5;
 }
 
+/* Papers Section */
+.resume-papers-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+}
+
+.resume-papers-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.resume-paper-item {
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.resume-paper-item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.resume-paper-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.resume-paper-meta {
+  font-size: 0.8rem;
+  color: var(--primary-color);
+  font-family: monospace;
+  margin-bottom: 6px;
+}
+
+.resume-paper-description {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.resume-paper-description li {
+  position: relative;
+  padding-left: 15px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.resume-paper-description li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--primary-color);
+}
+
 /* Modal Styles (same as Portfolio) */
 .modal-overlay {
   position: fixed;
@@ -351,6 +432,10 @@
 
 .modal-header {
   position: relative;
+}
+
+.modal-header.no-image .modal-title-row {
+  padding-top: 45px;
 }
 
 .modal-image {

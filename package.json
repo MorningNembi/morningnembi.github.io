@@ -5,10 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "prebuild": "cp index.template.html index.html",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "predeploy": "npm run build && cp dist/index.html ./ && cp -r dist/assets ./ && cp public/404.html ./",
+    "predeploy": "npm run build && cp dist/index.html ./ && rm -rf assets && cp -r dist/assets ./assets && cp public/404.html ./",
     "deploy": "git add . && git commit -m 'Deploy' && git push origin main"
   },
   "dependencies": {
