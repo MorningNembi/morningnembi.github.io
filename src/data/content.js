@@ -167,7 +167,7 @@ export const content = {
           details: {
             problem: '공동구매 공고 생성·참여 관리의 번거로움과 정보 탐색의 어려움',
             solution: '생성형 AI로 URL 기반 공고글 자동 생성과 자연어 챗봇을 구현해 공동구매 전 과정을 자동화했습니다.',
-            role: 'AI Engineer (AI 2인 팀)',
+            role: 'AI Engineer (팀 7명: FE 1·BE 2·CL 2·AI 2)',
             tech: ['LangGraph', 'FastAPI', 'pgvector', 'MySQL', 'Docker', 'Langfuse', 'Vertex AI'],
             features: [
               'URL 기반 공고글 자동 생성 (LangGraph 크롤링 파이프라인, OCR 폴백)',
@@ -192,7 +192,7 @@ export const content = {
           details: {
             problem: '학습 자료를 바탕으로 스스로 문제를 만들어 공부하기 어려움',
             solution: 'PDF 기반 RAG 파이프라인과 프롬프트 엔지니어링으로 난이도·유형별 문제를 자동 생성하는 서비스를 구축했습니다.',
-            role: 'AI Engineer (AI 2인 팀)',
+            role: 'AI Engineer (팀 6명: FE 1·BE 1·CL 2·AI 2)',
             tech: ['LangChain', 'RAG', 'FastAPI', 'OpenAI', 'Docker', 'YAML'],
             features: [
               'PDF 문서 기반 RAG 파이프라인 (FAISS retriever)',
@@ -459,7 +459,7 @@ export const content = {
           details: {
             problem: 'Group buying is cumbersome (post creation, participation management) and information is hard to find',
             solution: 'Automated the whole group buying flow with generative AI: URL-based post generation and a natural language chatbot.',
-            role: 'AI Engineer (2-person AI team)',
+            role: 'AI Engineer (Team of 7: FE 1, BE 2, CL 2, AI 2)',
             tech: ['LangGraph', 'FastAPI', 'pgvector', 'MySQL', 'Docker', 'Langfuse', 'Vertex AI'],
             features: [
               'URL-based post generation (LangGraph crawling pipeline with OCR fallback)',
@@ -484,7 +484,7 @@ export const content = {
           details: {
             problem: 'Creating your own practice questions from study material is hard',
             solution: 'Built a service that generates questions by difficulty and type from PDF documents using a RAG pipeline and prompt engineering.',
-            role: 'AI Engineer (2-person AI team)',
+            role: 'AI Engineer (Team of 6: FE 1, BE 1, CL 2, AI 2)',
             tech: ['LangChain', 'RAG', 'FastAPI', 'OpenAI', 'Docker', 'YAML'],
             features: [
               'PDF-based RAG pipeline (FAISS retriever)',
