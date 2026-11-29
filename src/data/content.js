@@ -179,7 +179,7 @@ export const content = {
             troubleshooting: 'Groundedness Check를 직접 제안해 도입했지만 광고·네비게이션 노이즈로 오버필터링이 발생해 성공률이 96%→80%로 떨어졌습니다. 50개 URL을 실측(F1 0.95)한 뒤 Cosine Similarity 기반 검색 구조로 대체해 성공률 96%·정확도 94%·평균 25.3초를 회복했고, Supervisor 라우팅을 단순화해 불필요한 토큰 소모도 줄였습니다.'
           },
           links: {
-            demo: 'https://moongsan.com/',
+            demo: null,
             github: 'https://github.com/100-hours-a-week/14-YG-AI/tree/dev'
           }
         },
@@ -471,7 +471,7 @@ export const content = {
             troubleshooting: 'I proposed and introduced a Groundedness Check, but advertising and navigation noise caused over-filtering and success rate fell from 96% to 80%. After measuring 50 URLs (F1 0.95), I replaced it with Cosine Similarity retrieval, recovering 96% success rate, 94% accuracy, and 25.3s average response, and simplified Supervisor routing to cut unnecessary token usage.'
           },
           links: {
-            demo: 'https://moongsan.com/',
+            demo: null,
             github: 'https://github.com/100-hours-a-week/14-YG-AI/tree/dev'
           }
         },
